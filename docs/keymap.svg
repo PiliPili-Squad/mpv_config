@@ -1,0 +1,423 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 478" width="984" height="478">
+  <defs>
+    <linearGradient id="heat5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4d3113"/>
+      <stop offset="100%" stop-color="#38220c"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="983" height="477" rx="14" fill="#0b0b0d" stroke="#1f1f25"/>
+  <text x="26" y="37" fill="#fafafa" font-size="16" font-weight="700" font-family="system-ui, 'Microsoft YaHei', sans-serif">快捷键热力图</text>
+  <rect x="138" y="22" width="76" height="20" rx="10" fill="#0d2619" stroke="#164e2e"/>
+  <circle cx="151" cy="32" r="3" fill="#4ade80"/>
+  <text x="160" y="36" fill="#4ade80" font-size="10.5" font-weight="600" font-family="ui-monospace, Consolas, monospace">mpv 0.42+</text>
+  <text x="228" y="36" fill="#71717a" font-size="11" font-family="system-ui, 'Microsoft YaHei', sans-serif">单键默认为小写 · 大写需按 Shift</text>
+  <text x="836" y="36" fill="#71717a" font-size="11" font-family="system-ui, 'Microsoft YaHei', sans-serif">低</text>
+  <rect x="854" y="26" width="13" height="13" rx="3" fill="#141315" stroke="#232125"/>
+  <rect x="872" y="26" width="13" height="13" rx="3" fill="#1b1713" stroke="#31271e"/>
+  <rect x="890" y="26" width="13" height="13" rx="3" fill="#261d14" stroke="#4a351f"/>
+  <rect x="908" y="26" width="13" height="13" rx="3" fill="#362514" stroke="#754c1e"/>
+  <rect x="926" y="26" width="13" height="13" rx="3" fill="url(#heat5)" stroke="#b87424"/>
+  <text x="948" y="36" fill="#d4d4d8" font-size="11" font-family="system-ui, 'Microsoft YaHei', sans-serif">高</text>
+  <line x1="26" y1="56" x2="958" y2="56" stroke="#1a1a20"/>
+  <g>
+    <rect x="26" y="74" width="62" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="34" y="90" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">ESC</text>
+    <text x="57" y="108" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">退全屏</text>
+  </g>
+  <g>
+    <rect x="115.6" y="74" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="123.6" y="90" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F1</text>
+  </g>
+  <g>
+    <rect x="169.6" y="74" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="177.6" y="90" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F2</text>
+    <text x="193.6" y="108" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">下混</text>
+  </g>
+  <g>
+    <rect x="223.6" y="74" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="231.6" y="90" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F3</text>
+  </g>
+  <g>
+    <rect x="277.6" y="74" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="285.6" y="90" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F4</text>
+  </g>
+  <g>
+    <rect x="348.40000000000003" y="74" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="356.40000000000003" y="90" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F5</text>
+  </g>
+  <g>
+    <rect x="402.40000000000003" y="74" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="410.40000000000003" y="90" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F6</text>
+    <text x="426.40000000000003" y="108" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">音设</text>
+  </g>
+  <g>
+    <rect x="456.40000000000003" y="74" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="464.40000000000003" y="90" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F7</text>
+  </g>
+  <g>
+    <rect x="510.40000000000003" y="74" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="518.4000000000001" y="90" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F8</text>
+  </g>
+  <g>
+    <rect x="581.2" y="74" width="56" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="589.2" y="90" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F9</text>
+    <text x="609.2" y="108" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">切菜单</text>
+  </g>
+  <g>
+    <rect x="643.2" y="74" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="651.2" y="90" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F10</text>
+  </g>
+  <g>
+    <rect x="697.2" y="74" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="705.2" y="90" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F11</text>
+  </g>
+  <g>
+    <rect x="751.2" y="74" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="759.2" y="90" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F12</text>
+  </g>
+  <g>
+    <rect x="824.4000000000001" y="74" width="56" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="832.4000000000001" y="90" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">HOME</text>
+    <text x="852.4000000000001" y="108" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">-60s</text>
+  </g>
+  <g>
+    <rect x="886.4000000000001" y="74" width="56" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="894.4000000000001" y="90" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">END</text>
+    <text x="914.4000000000001" y="108" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">+60s</text>
+  </g>
+  <g>
+    <rect x="26" y="124" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="34" y="140" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">`</text>
+    <text x="50" y="158" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">控制台</text>
+  </g>
+  <g>
+    <rect x="80" y="124" width="48" height="44" rx="7" fill="#141315" stroke="#232125" stroke-width="1"/>
+    <text x="88" y="140" fill="#71717a" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">1</text>
+    <text x="104" y="158" text-anchor="middle" fill="#52525b" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">对比-</text>
+  </g>
+  <g>
+    <rect x="134" y="124" width="48" height="44" rx="7" fill="#141315" stroke="#232125" stroke-width="1"/>
+    <text x="142" y="140" fill="#71717a" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">2</text>
+    <text x="158" y="158" text-anchor="middle" fill="#52525b" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">对比+</text>
+  </g>
+  <g>
+    <rect x="188" y="124" width="48" height="44" rx="7" fill="#141315" stroke="#232125" stroke-width="1"/>
+    <text x="196" y="140" fill="#71717a" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">3</text>
+    <text x="212" y="158" text-anchor="middle" fill="#52525b" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">亮度-</text>
+  </g>
+  <g>
+    <rect x="242" y="124" width="48" height="44" rx="7" fill="#141315" stroke="#232125" stroke-width="1"/>
+    <text x="250" y="140" fill="#71717a" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">4</text>
+    <text x="266" y="158" text-anchor="middle" fill="#52525b" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">亮度+</text>
+  </g>
+  <g>
+    <rect x="296" y="124" width="48" height="44" rx="7" fill="#141315" stroke="#232125" stroke-width="1"/>
+    <text x="304" y="140" fill="#71717a" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">5</text>
+    <text x="320" y="158" text-anchor="middle" fill="#52525b" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">伽马-</text>
+  </g>
+  <g>
+    <rect x="350" y="124" width="48" height="44" rx="7" fill="#141315" stroke="#232125" stroke-width="1"/>
+    <text x="358" y="140" fill="#71717a" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">6</text>
+    <text x="374" y="158" text-anchor="middle" fill="#52525b" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">伽马+</text>
+  </g>
+  <g>
+    <rect x="404" y="124" width="48" height="44" rx="7" fill="#141315" stroke="#232125" stroke-width="1"/>
+    <text x="412" y="140" fill="#71717a" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">7</text>
+    <text x="428" y="158" text-anchor="middle" fill="#52525b" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">饱和-</text>
+  </g>
+  <g>
+    <rect x="458" y="124" width="48" height="44" rx="7" fill="#141315" stroke="#232125" stroke-width="1"/>
+    <text x="466" y="140" fill="#71717a" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">8</text>
+    <text x="482" y="158" text-anchor="middle" fill="#52525b" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">饱和+</text>
+  </g>
+  <g>
+    <rect x="512" y="124" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="520" y="140" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">9</text>
+    <text x="536" y="158" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">音量-</text>
+  </g>
+  <g>
+    <rect x="566" y="124" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="574" y="140" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">0</text>
+    <text x="590" y="158" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">音量+</text>
+  </g>
+  <g>
+    <rect x="620" y="124" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="628" y="140" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">-</text>
+    <text x="644" y="158" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">色相-</text>
+  </g>
+  <g>
+    <rect x="674" y="124" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="682" y="140" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">=</text>
+    <text x="698" y="158" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">色相+</text>
+  </g>
+  <g>
+    <rect x="728" y="124" width="94" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="736" y="140" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">BS</text>
+    <text x="775" y="158" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">重置速</text>
+  </g>
+  <g>
+    <rect x="847.2" y="124" width="56" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="855.2" y="140" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">PGUP</text>
+    <text x="875.2" y="158" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">上章/集</text>
+  </g>
+  <g>
+    <rect x="909.2" y="124" width="56" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="917.2" y="140" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">PGDN</text>
+    <text x="937.2" y="158" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">下章/集</text>
+  </g>
+  <g>
+    <rect x="26" y="174" width="72" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="34" y="190" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">TAB</text>
+    <text x="62" y="208" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">统计/UI</text>
+  </g>
+  <g>
+    <rect x="104" y="174" width="48" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="112" y="190" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">Q</text>
+    <text x="128" y="208" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">退出</text>
+  </g>
+  <g>
+    <rect x="158" y="174" width="48" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="166" y="190" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">W</text>
+    <text x="182" y="208" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">音轨</text>
+  </g>
+  <g>
+    <rect x="212" y="174" width="48" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="220" y="190" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">E</text>
+    <text x="236" y="208" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">字幕轨</text>
+  </g>
+  <g>
+    <rect x="266" y="174" width="48" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="274" y="190" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">R</text>
+    <text x="290" y="208" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">最近</text>
+  </g>
+  <g>
+    <rect x="320" y="174" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="328" y="190" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">T</text>
+    <text x="344" y="208" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">进度条</text>
+  </g>
+  <g>
+    <rect x="374" y="174" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="382" y="190" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">Y</text>
+    <text x="398" y="208" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">切字体</text>
+  </g>
+  <g>
+    <rect x="428" y="174" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="436" y="190" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">U</text>
+    <text x="452" y="208" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">ASS样</text>
+  </g>
+  <g>
+    <rect x="482" y="174" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="490" y="190" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">I</text>
+  </g>
+  <g>
+    <rect x="536" y="174" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="544" y="190" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">O</text>
+    <text x="560" y="208" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">打开</text>
+  </g>
+  <g>
+    <rect x="590" y="174" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="598" y="190" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">P</text>
+    <text x="614" y="208" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">画中画</text>
+  </g>
+  <g>
+    <rect x="644" y="174" width="48" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="652" y="190" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">[</text>
+    <text x="668" y="208" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">减速</text>
+  </g>
+  <g>
+    <rect x="698" y="174" width="48" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="706" y="190" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">]</text>
+    <text x="722" y="208" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">加速</text>
+  </g>
+  <g>
+    <rect x="752" y="174" width="70" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="760" y="190" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">\</text>
+    <text x="787" y="208" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">极简条</text>
+  </g>
+  <g>
+    <rect x="26" y="224" width="89" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="34" y="240" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">CAPS</text>
+  </g>
+  <g>
+    <rect x="121" y="224" width="48" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="129" y="240" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">A</text>
+    <text x="145" y="258" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">列表</text>
+  </g>
+  <g>
+    <rect x="175" y="224" width="48" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="183" y="240" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">S</text>
+    <text x="199" y="258" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">截屏</text>
+  </g>
+  <g>
+    <rect x="229" y="224" width="48" height="44" rx="7" fill="url(#heat5)" stroke="#b87424" stroke-width="1.35"/>
+    <text x="237" y="240" fill="#fbbf24" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">D</text>
+    <text x="253" y="258" text-anchor="middle" fill="#fffbeb" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">弹幕</text>
+  </g>
+  <g>
+    <rect x="283" y="224" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="291" y="240" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F</text>
+  </g>
+  <g>
+    <rect x="337" y="224" width="48" height="44" rx="7" fill="url(#heat5)" stroke="#b87424" stroke-width="1.35"/>
+    <text x="345" y="240" fill="#fbbf24" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">G</text>
+    <text x="361" y="258" text-anchor="middle" fill="#fffbeb" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">加书签</text>
+  </g>
+  <g>
+    <rect x="391" y="224" width="48" height="44" rx="7" fill="url(#heat5)" stroke="#b87424" stroke-width="1.35"/>
+    <text x="399" y="240" fill="#fbbf24" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">H</text>
+    <text x="415" y="258" text-anchor="middle" fill="#fffbeb" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">书签墙</text>
+  </g>
+  <g>
+    <rect x="445" y="224" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="453" y="240" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">J</text>
+    <text x="469" y="258" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">字幕显</text>
+  </g>
+  <g>
+    <rect x="499" y="224" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="507" y="240" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">K</text>
+    <text x="523" y="258" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">次字幕</text>
+  </g>
+  <g>
+    <rect x="553" y="224" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="561" y="240" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">L</text>
+    <text x="577" y="258" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">循环</text>
+  </g>
+  <g>
+    <rect x="607" y="224" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="615" y="240" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">;</text>
+    <text x="631" y="258" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">音延0</text>
+  </g>
+  <g>
+    <rect x="661" y="224" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="669" y="240" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">'</text>
+    <text x="685" y="258" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">音量+</text>
+  </g>
+  <g>
+    <rect x="715" y="224" width="107" height="44" rx="7" fill="url(#heat5)" stroke="#b87424" stroke-width="1.35"/>
+    <text x="723" y="240" fill="#fbbf24" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">ENTER</text>
+    <text x="768.5" y="258" text-anchor="middle" fill="#fffbeb" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">全屏</text>
+  </g>
+  <g>
+    <rect x="847.2" y="224" width="56" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="855.2" y="240" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">↑</text>
+    <text x="875.2" y="258" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">上句</text>
+  </g>
+  <g>
+    <rect x="26" y="274" width="116" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="34" y="290" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">SHIFT</text>
+    <text x="84" y="308" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">修饰键</text>
+  </g>
+  <g>
+    <rect x="148" y="274" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="156" y="290" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">Z</text>
+    <text x="172" y="308" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">字号-</text>
+  </g>
+  <g>
+    <rect x="202" y="274" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="210" y="290" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">X</text>
+    <text x="226" y="308" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">字号+</text>
+  </g>
+  <g>
+    <rect x="256" y="274" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="264" y="290" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">C</text>
+    <text x="280" y="308" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">剪贴板</text>
+  </g>
+  <g>
+    <rect x="310" y="274" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="318" y="290" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">V</text>
+    <text x="334" y="308" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">顶栏</text>
+  </g>
+  <g>
+    <rect x="364" y="274" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="372" y="290" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">B</text>
+    <text x="388" y="308" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">最小化</text>
+  </g>
+  <g>
+    <rect x="418" y="274" width="48" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="426" y="290" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">N</text>
+    <text x="442" y="308" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">字延0</text>
+  </g>
+  <g>
+    <rect x="472" y="274" width="48" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="480" y="290" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">M</text>
+    <text x="496" y="308" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">静音</text>
+  </g>
+  <g>
+    <rect x="526" y="274" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="534" y="290" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">,</text>
+    <text x="550" y="308" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">上帧</text>
+  </g>
+  <g>
+    <rect x="580" y="274" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="588" y="290" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">.</text>
+    <text x="604" y="308" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">下帧</text>
+  </g>
+  <g>
+    <rect x="634" y="274" width="48" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="642" y="290" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">/</text>
+    <text x="658" y="308" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">音量-</text>
+  </g>
+  <g>
+    <rect x="688" y="274" width="134" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="696" y="290" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">SHIFT</text>
+  </g>
+  <g>
+    <rect x="847.2" y="274" width="56" height="44" rx="7" fill="url(#heat5)" stroke="#b87424" stroke-width="1.35"/>
+    <text x="855.2" y="290" fill="#fbbf24" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">←</text>
+    <text x="875.2" y="308" text-anchor="middle" fill="#fffbeb" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">-5s</text>
+  </g>
+  <g>
+    <rect x="909.2" y="274" width="56" height="44" rx="7" fill="url(#heat5)" stroke="#b87424" stroke-width="1.35"/>
+    <text x="917.2" y="290" fill="#fbbf24" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">→</text>
+    <text x="937.2" y="308" text-anchor="middle" fill="#fffbeb" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">+5s/倍速</text>
+  </g>
+  <g>
+    <rect x="26" y="324" width="75" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="34" y="340" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">CTRL</text>
+    <text x="63.5" y="358" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">修饰键</text>
+  </g>
+  <g>
+    <rect x="107" y="324" width="59" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="115" y="340" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">WIN</text>
+  </g>
+  <g>
+    <rect x="172" y="324" width="72" height="44" rx="7" fill="#261d14" stroke="#4a351f" stroke-width="1"/>
+    <text x="180" y="340" fill="#d6b892" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">ALT</text>
+    <text x="208" y="358" text-anchor="middle" fill="#b89974" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">修饰键</text>
+  </g>
+  <g>
+    <rect x="250" y="324" width="342" height="44" rx="7" fill="url(#heat5)" stroke="#b87424" stroke-width="1.35"/>
+    <text x="258" y="340" fill="#fbbf24" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">SPACE</text>
+    <text x="421" y="358" text-anchor="middle" fill="#fffbeb" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">暂停 · 长按 2.5x · 待机续播</text>
+  </g>
+  <g>
+    <rect x="598" y="324" width="64" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="606" y="340" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">ALT</text>
+  </g>
+  <g>
+    <rect x="668" y="324" width="62" height="44" rx="7" fill="#1b1713" stroke="#31271e" stroke-width="1"/>
+    <text x="676" y="340" fill="#a89886" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">MENU</text>
+    <text x="699" y="358" text-anchor="middle" fill="#857564" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">菜单</text>
+  </g>
+  <g>
+    <rect x="736" y="324" width="86" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
+    <text x="744" y="340" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">CTRL</text>
+  </g>
+  <g>
+    <rect x="847.2" y="324" width="56" height="44" rx="7" fill="#362514" stroke="#754c1e" stroke-width="1.15"/>
+    <text x="855.2" y="340" fill="#f5c478" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">↓</text>
+    <text x="875.2" y="358" text-anchor="middle" fill="#e8cfa6" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">下句</text>
+  </g>
+  <rect x="26" y="390" width="932" height="74" rx="10" fill="#121215" stroke="#1f1f25"/>
+  <line x1="343" y1="406" x2="343" y2="448" stroke="#222228"/>
+  <line x1="660" y1="406" x2="660" y2="448" stroke="#222228"/>
+  <text x="44" y="413" fill="#71717a" font-size="11" font-weight="500" font-family="system-ui, 'Microsoft YaHei', sans-serif">鼠标操作</text>
+  <text x="44" y="433" fill="#f4f4f5" font-size="12" font-weight="600" font-family="system-ui, 'Microsoft YaHei', sans-serif">左键暂停 · 双击全屏 · 右键菜单</text>
+  <text x="44" y="450" fill="#71717a" font-size="11" font-family="system-ui, 'Microsoft YaHei', sans-serif">进度条右键 增删书签 · 滚轮 调节音量</text>
+  <text x="361" y="413" fill="#71717a" font-size="11" font-weight="500" font-family="system-ui, 'Microsoft YaHei', sans-serif">Ctrl 组合键</text>
+  <text x="361" y="433" fill="#f4f4f5" font-size="12" font-weight="600" font-family="system-ui, 'Microsoft YaHei', sans-serif">Ctrl+d/f 弹幕 · Ctrl+g 文件书签</text>
+  <text x="361" y="450" fill="#71717a" font-size="11" font-family="system-ui, 'Microsoft YaHei', sans-serif">Ctrl+k 检索全部快捷键 · Ctrl+o 打开</text>
+  <text x="678" y="413" fill="#71717a" font-size="11" font-weight="500" font-family="system-ui, 'Microsoft YaHei', sans-serif">Shift / Alt 组合键</text>
+  <text x="678" y="433" fill="#f4f4f5" font-size="12" font-weight="600" font-family="system-ui, 'Microsoft YaHei', sans-serif">Shift+↑/↓ 跳OP · Alt+2~9 预设</text>
+  <text x="678" y="450" fill="#71717a" font-size="11" font-family="system-ui, 'Microsoft YaHei', sans-serif">Shift+n 测速卡 · Shift+h 历史记录</text>
+</svg>

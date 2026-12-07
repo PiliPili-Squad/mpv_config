@@ -1,0 +1,9 @@
+{
+    "name":  "ff2mpv",
+    "description":  "ff2mpv\u0027s native manifest",
+    "path":  "ff2mpv.bat",
+    "type":  "stdio",
+    "allowed_origins":  [
+                            "chrome-extension://ephjcajbkgplkjmelpglennepbpmdpjg/"
+                        ]
+}

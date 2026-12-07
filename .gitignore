@@ -1,0 +1,20 @@
+# 根目录大体积运行时二进制（超出 GitHub 限制或可通过 updater.bat / Releases 获取）
+/mpv.exe
+/mpv.com
+/yt-dlp.exe
+/luajit.exe
+/lua51.dll
+
+# 运行时缓存、用户历史与日志
+portable_config/_cache/
+portable_config/files/
+portable_config/exports/
+portable_config/script-opts/switch_input_state.txt
+*.log
+
+# 打包产物与临时文件
+*.7z
+*.zip
+*.tmp
+.DS_Store
+Thumbs.db
