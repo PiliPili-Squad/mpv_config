@@ -59,47 +59,9 @@ function Button:render()
 	-- Tooltip on hover
 	if is_hover and self.tooltip then ass:tooltip(self, self.tooltip) end
 
-	local h, w = self.by - self.ay, self.bx - self.ax
-	local cy = round(self.ay + h / 2)
-
-	-- Wide pill mode (e.g. button:net_speed:3.2): icon + text side-by-side, zero overlap
-	if self.badge and self.badge ~= '' and w >= h * 1.6 then
-		local text = tostring(self.badge)
-		local has_icon = self.icon and self.icon ~= ''
-		local icon_size = has_icon and round(h * 0.62) or 0
-		local gap = has_icon and round(h * 0.16) or 0
-		local text_size = round(h * 0.54)
-		local text_opts = {
-			size = text_size,
-			color = foreground,
-			border = self.active and 0 or options.text_border * state.scale,
-			border_color = background,
-			opacity = visibility,
-		}
-		local txt_w = text_width(text, text_opts)
-		local avail_w = math.max(10, w - icon_size - gap - 6)
-		if txt_w > avail_w and txt_w > 0 then
-			text_size = math.max(9, round(text_size * (avail_w / txt_w)))
-			text_opts.size = text_size
-			txt_w = text_width(text, text_opts)
-		end
-		local total_w = icon_size + gap + txt_w
-		local start_x = self.ax + (w - total_w) / 2
-		if has_icon then
-			ass:icon(round(start_x + icon_size / 2), cy, icon_size, self.icon, {
-				color = foreground,
-				border = self.active and 0 or options.text_border * state.scale,
-				border_color = background,
-				opacity = visibility,
-			})
-		end
-		ass:txt(round(start_x + icon_size + gap), cy, 4, text, text_opts)
-		return ass
-	end
-
 	-- Badge
 	local icon_clip
-	if self.badge and self.badge ~= '' then
+	if self.badge then
 		local badge_font_size = self.font_size * 0.6
 		local badge_opts = {size = badge_font_size, color = background, opacity = visibility}
 		local badge_width = text_width(self.badge, badge_opts)

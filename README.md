@@ -19,7 +19,7 @@
 
 ### 3. 弹幕与网络流实时测速
 - **弹幕系统（`uosc_danmaku`）**：支持自动匹配与多源搜索弹幕，右键菜单与底栏按钮一键开关与调延迟。
-- **实时网速监控（`speed-monitor`）**：播放网络流时底栏常驻实时下载速率，点击或按 `Shift+n` 展开折线测速详情卡。
+- **实时网速监控（`speed-monitor`）**：独立于 `uosc` 控件运行，播放网络流时在右下角控制栏正上方无框透明显示实时速率并随底栏同步显隐（缓存至片尾自动隐藏）；悬停查看详情提示，点击或按 `Shift+n` 展开折线测速详情卡。
 
 ### 4. 双右键菜单切换与便捷交互
 - **单配置双菜单（`switch-input-conf`）**：基于 `uosc` 界面，按 `F9` 可随时在 **uosc 菜单** 与 **Windows 原生右键菜单（`dyn_menu`）** 之间切换，自定义快捷键只需维护一份 `portable_config\input.conf`。
@@ -89,6 +89,18 @@
   - **不受影响的功能**：正常视频播放、弹幕加载、进度条悬浮缩略图（`thumbfast` 调用 `mpv.exe` 子进程，不依赖 `ffmpeg`）。
 - **可选依赖 `yt-dlp.exe`**（Releases 整合包已内置，也可通过 `updater.bat` 下载）：仅在直接播放 YouTube、Bilibili、Twitch 等网页视频链接时需要；仅看本地视频或 Emby / 直链时无需安装。
 - **杀毒软件误报说明**：`portable_config\bin\mpv-stream-cache.exe` 为自编译 Rust 本地代理程序（源码见 [mpv-stream-cache](https://github.com/PiliPili-Squad/mpv-stream-cache)），若网络流悬浮缩略图失效，请检查 Windows Defender 或杀软是否误拦截并添加放行。
+
+---
+
+## 上游脚本本地定制与升级注意事项
+
+如果后续打算单独覆盖升级以下第三方脚本，请注意本整合包保留的少量定制点：
+
+- **`uosc`（基于 `dyphire/mpv-config` 改版并同步上游最新代码）**：
+  - 已完全移除网速控件侵入修改，可自由调整 `portable_config\script-opts\uosc.conf` 中的 `controls=` 与缩放比例。
+  - 仅在 `scripts\uosc\elements\Timeline.lua` 与 `TopBar.lua` 中保留了跳过 `[书签]` 伪章节前缀的最小过滤，以配合 `visual_bookmark` 的进度条书签刻度同步。如果覆盖升级为纯上游 `uosc` 且未重新合入该过滤，带原生章节的视频在添加书签后会在进度条/顶栏显示 `[书签]` 条目（也可在 `visual_bookmark.conf` 中设置 `mark_bookmark_as_chapter=no` 零改代码规避）。
+- **`recentmenu.lua`（最近播放记录）**：
+  - 针对 Emby 与网络串流做了两处兼容性修复：① `split_path` 改用 `utils.split_path`，避免无扩展名或目录含 `.` 的流媒体链接拆分错乱；② `is_same_series` 跳过网络协议 URL，防止不同串流剧集被误判为同系列合并去重。覆盖升级上游 `recentmenu.lua` 时建议保留这两处修复。
 
 ---
 

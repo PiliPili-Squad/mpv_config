@@ -178,9 +178,9 @@ function Controls:init_options()
 				if badge then self:register_badge_updater(badge, element) end
 			end
 		elseif kind == 'button' then
-			if #params < 1 or #params > 2 then
+			if #params ~= 1 then
 				mp.error(string.format(
-					'managed button needs 1-2 parameters, %d received: %s', #params, table.concat(params, '/')
+					'managed button needs 1 parameter, %d received: %s', #params, table.concat(params, '/')
 				))
 			else
 				local element = ManagedButton:new('control_' .. i, {
@@ -189,7 +189,7 @@ function Controls:init_options()
 					anchor_id = 'controls',
 					on_hide = function() self:reflow() end,
 				})
-				table_assign(control, {element = element, sizing = 'static', scale = 1, ratio = tonumber(params[2]) or 1})
+				table_assign(control, {element = element, sizing = 'static', scale = 1, ratio = 1})
 			end
 		elseif kind == 'speed' then
 			if not Elements.speed then
