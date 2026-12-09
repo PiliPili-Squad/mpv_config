@@ -59,7 +59,7 @@
 | 快捷键 | 功能说明 |
 | :--- | :--- |
 | `左键单击` / `空格` | 播放 / 暂停（待机时按 `空格` 续播上次文件） |
-| `左键双击` / `Enter` | 全屏 / 退出全屏 |
+| `左键双击` / `Enter` / `f` | 全屏 / 退出全屏 |
 | `右键` / `F9` | 打开菜单 / 切换 uosc 与原生右键菜单 |
 | `长按 →` / `长按空格` | 临时倍速快进（松手恢复） |
 | `←` / `→` / `Shift+←/→` | 快退 / 快进 5 秒（按住 `Shift` 精准跳转 1 秒） |
@@ -108,6 +108,7 @@
 
 感谢以下优秀的开源项目与社区贡献者：
 
+- [ZBound/mpv_config](https://github.com/ZBound/mpv_config)
 - [mpv-player/mpv](https://github.com/mpv-player/mpv)
 - [tomasklaen/uosc](https://github.com/tomasklaen/uosc)
 - [dyphire/mpv-config](https://github.com/dyphire/mpv-config)

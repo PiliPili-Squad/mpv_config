@@ -254,8 +254,9 @@
     <text x="253" y="258" text-anchor="middle" fill="#fffbeb" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">弹幕</text>
   </g>
   <g>
-    <rect x="283" y="224" width="48" height="44" rx="7" fill="#0e0e11" stroke="#18181d" stroke-width="1"/>
-    <text x="291" y="240" fill="#303038" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F</text>
+    <rect x="283" y="224" width="48" height="44" rx="7" fill="url(#heat5)" stroke="#b87424" stroke-width="1.35"/>
+    <text x="291" y="240" fill="#fbbf24" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">F</text>
+    <text x="307" y="258" text-anchor="middle" fill="#fffbeb" font-size="11" font-weight="500" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">全屏</text>
   </g>
   <g>
     <rect x="337" y="224" width="48" height="44" rx="7" fill="url(#heat5)" stroke="#b87424" stroke-width="1.35"/>
