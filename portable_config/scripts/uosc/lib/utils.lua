@@ -745,17 +745,26 @@ function serialize_chapter_ranges(normalized_chapters)
 		if alt_patterns then meta.patterns = itable_join(meta.patterns, alt_patterns) end
 	end
 
-	-- Clone chapters
+	-- Clone chapters (keep bookmarks in returned chapters for timeline markers,
+	-- but exclude `[书签]` pseudo-chapters when computing chapter ranges so they
+	-- don't truncate OP/ED/SponsorBlock coloring or trigger false matches)
 	local chapters = {}
-	for i, normalized in ipairs(normalized_chapters) do chapters[i] = table_assign({}, normalized) end
+	local real_chapters = {}
+	for i, normalized in ipairs(normalized_chapters) do
+		local ch = table_assign({}, normalized)
+		chapters[i] = ch
+		if not (ch.title and ch.title:find('^%[书签%]')) then
+			real_chapters[#real_chapters + 1] = ch
+		end
+	end
 
-	for i, chapter in ipairs(chapters) do
+	for i, chapter in ipairs(real_chapters) do
 		-- Simple ranges
 		for _, meta in ipairs(simple_ranges) do
 			if config.chapter_ranges[meta.name] then
 				local match = itable_find(meta.patterns, function(p) return chapter.lowercase_title:find(p) end)
 				if match then
-					local next_chapter = chapters[i + 1]
+					local next_chapter = real_chapters[i + 1]
 					if next_chapter or not meta.requires_next_chapter then
 						ranges[#ranges + 1] = table_assign({
 							start = chapter.time,
@@ -770,8 +779,8 @@ function serialize_chapter_ranges(normalized_chapters)
 		if config.chapter_ranges.ads then
 			local id = chapter.lowercase_title:match('segment start *%(([%w]%w-)%)')
 			if id then -- ad range from sponsorblock
-				for j = i + 1, #chapters, 1 do
-					local end_chapter = chapters[j]
+				for j = i + 1, #real_chapters, 1 do
+					local end_chapter = real_chapters[j]
 					local end_match = end_chapter.lowercase_title:match('segment end *%(' .. id .. '%)')
 					if end_match then
 						local range = table_assign({
@@ -787,7 +796,7 @@ function serialize_chapter_ranges(normalized_chapters)
 				end -- single chapter for ad
 			elseif not chapter.is_end_only and
 				(chapter.lowercase_title:find('%[sponsorblock%]:') or chapter.lowercase_title:find('^sponsors?')) then
-				local next_chapter = chapters[i + 1]
+				local next_chapter = real_chapters[i + 1]
 				ranges[#ranges + 1] = table_assign({
 					start = chapter.time,
 					['end'] = next_chapter and next_chapter.time or math.huge,

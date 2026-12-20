@@ -98,7 +98,7 @@
 
 - **`uosc`（基于 `dyphire/mpv-config` 改版并同步上游最新代码）**：
   - 已完全移除网速控件侵入修改，可自由调整 `portable_config\script-opts\uosc.conf` 中的 `controls=` 与缩放比例。
-  - 仅在 `scripts\uosc\elements\Timeline.lua` 与 `TopBar.lua` 中保留了跳过 `[书签]` 伪章节前缀的最小过滤，以配合 `visual_bookmark` 的进度条书签刻度同步。如果覆盖升级为纯上游 `uosc` 且未重新合入该过滤，带原生章节的视频在添加书签后会在进度条/顶栏显示 `[书签]` 条目（也可在 `visual_bookmark.conf` 中设置 `mark_bookmark_as_chapter=no` 零改代码规避）。
+  - 仅在 `scripts\uosc\elements\Timeline.lua`、`TopBar.lua` 与 `scripts\uosc\lib\utils.lua`（`serialize_chapter_ranges`）中保留了跳过 `[书签]` 伪章节前缀的最小过滤，以配合 `visual_bookmark` 的进度条书签刻度同步，同时避免书签干扰悬停/顶栏章节名或截断 OP/ED/SponsorBlock 进度条染色区间。如果覆盖升级为纯上游 `uosc` 且未重新合入该过滤，带原生章节的视频在添加书签后会在进度条/顶栏显示 `[书签]` 条目并可能截断章节染色（也可在 `visual_bookmark.conf` 中设置 `mark_bookmark_as_chapter=no` 零改代码规避）。
 - **`recentmenu.lua`（最近播放记录）**：
   - 针对 Emby 与网络串流做了两处兼容性修复：① `split_path` 改用 `utils.split_path`，避免无扩展名或目录含 `.` 的流媒体链接拆分错乱；② `is_same_series` 跳过网络协议 URL，防止不同串流剧集被误判为同系列合并去重。覆盖升级上游 `recentmenu.lua` 时建议保留这两处修复。
 
